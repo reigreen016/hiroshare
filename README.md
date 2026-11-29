@@ -8,6 +8,8 @@ A campus ride-sharing iOS app prototype for the commute between **Hiroshima Univ
 
 Drivers with empty seats offer rides along a fixed bus-stop corridor. Passengers book a seat with one tap and thank the driver with a small gift instead of money. Every shared ride shows how much CO₂ was saved, grows your tree, and counts toward a monthly campus leaderboard.
 
+Specification: [English](docs/SPEC.en.md) · [日本語](docs/SPEC.md)
+
 > 広島大学 東広島キャンパス ⇄ JR西条駅の通学向けライドシェアアプリのプロトタイプです。仕様は [docs/SPEC.md](docs/SPEC.md)（日本語）を見てください。
 
 ## Features
@@ -63,6 +65,7 @@ NoriAiSaijo/
 ├── TripsAndCommunity.swift   # My Trips, Leaderboard, completion
 └── StopsMap.swift            # Apple Maps view of stops and routes
 docs/
+├── SPEC.en.md                # Specification (English)
 └── SPEC.md                   # Specification (Japanese)
 ```
 
@@ -72,5 +75,5 @@ The Xcode project is still named `NoriAiSaijo` (the app's working title); the ap
 
 - This is a class prototype. All data stays on the device; there is no server, login, or payment.
 - Bus-stop names and coordinates are approximate.
-- CO₂ figures are estimates (0.13 kg-CO₂ per car-km). Drivers and passengers are both credited for the same saving, so leaderboard totals overstate the real reduction. See [docs/SPEC.md](docs/SPEC.md) §5.
+- CO₂ figures are estimates (0.13 kg-CO₂ per car-km). Drivers and passengers are both credited for the same saving, so leaderboard totals overstate the real reduction. See [docs/SPEC.en.md](docs/SPEC.en.md) §5.
 - Names other than the four demo accounts on the leaderboard are sample data.

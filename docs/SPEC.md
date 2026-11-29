@@ -1,5 +1,7 @@
 # hiroshare 仕様書
 
+[English version](SPEC.en.md)
+
 広島大学 東広島キャンパス ⇄ JR西条駅 間の通学を対象にした、学生・教職員向けライドシェア（相乗り）アプリのプロトタイプ仕様書です。授業「L12 Group work（Urban and Data Science）」の課題として作成し、グループで作った要件定義書をもとに実装しています。
 
 - 対象バージョン：1.0（MVP）
